@@ -1,0 +1,6 @@
+{
+  "name": "Football Manager",
+  "description": "Manage your club, craft winning tactics, play live simulated matches, buy and sell players, and chase the league title.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

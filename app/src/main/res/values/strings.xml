@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Football Manager</string>
+    <string name="nav_home">Club</string>
+    <string name="nav_squad">Squad</string>
+    <string name="nav_league">League</string>
+    <string name="nav_transfers">Market</string>
+    <string name="play_match">Play Match</string>
+    <string name="next_season">Start Next Season</string>
+    <string name="choose_club">Choose Your Club</string>
+    <string name="new_career">New Career</string>
+    <string name="cd_club_crest">Club crest</string>
+    <string name="cd_stadium_hero">Floodlit football stadium at night</string>
+    <string name="cd_trophy_banner">Championship gold trophy</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_switch_club">Switch club or start new career</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_search">Search players</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_prev_week">Previous matchweek</string>
+    <string name="cd_next_week">Next matchweek</string>
+    <string name="cd_pause">Pause simulation</string>
+    <string name="cd_play">Resume simulation</string>
+    <string name="cd_skip_ft">Skip to full time</string>
+    <string name="cd_tactics">Tactical controls</string>
+    <string name="cd_training">Run training session</string>
+    <string name="empty_market_title">No players match your filter</string>
+    <string name="empty_market_body">Try clearing your search query or switching position filters to browse more targets.</string>
+    <string name="empty_news_title">Season kicks off soon</string>
+    <string name="empty_news_body">Play your opening match or make a transfer signing to see club updates here.</string>
+    <string name="empty_scorers_title">Golden Boot wide open</string>
+    <string name="empty_scorers_body">Goals and assists from across the league will appear after the first matchweek.</string>
+</resources>
